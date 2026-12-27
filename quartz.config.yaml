@@ -210,6 +210,8 @@ plugins:
     position: beforeBody
     priority: 5
     condition: not-index
+  options:
+    rootName: Accueil
 - source: '@quartz-community/comments'
   enabled: false
   options:
