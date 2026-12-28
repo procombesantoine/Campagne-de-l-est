@@ -2,6 +2,10 @@
 title: "Campagne de l'Est"
 ---
 
+![Soldat Dwendalien](/static/img/soldat-dwendalien.webp)
+
+---
+
 Le carnet commun de notre campagne à **Wildemount**. Année en cours : **836 CD**.
 
 - [[personnages-joueurs/index|Personnages joueurs]]
