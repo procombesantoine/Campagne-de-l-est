@@ -2,7 +2,7 @@
 title: "Campagne de l'Est"
 ---
 
-![Soldat Dwendalien](/static/img/soldat-dwendalien.webp)
+![Soldat Dwendalien](../public/images/soldat-dwendalien.webp)
 
 ---
 

@@ -1,6 +1,6 @@
 # Gnolls
 
-![Illustration d'un gnoll](/static/img/gnoll.jpg)
+![Illustration d'un gnoll](../public/images/gnoll.jpg)
 *Un gnoll féroce brandissant une arme primitive. (Source : Wikimedia Commons)*
 
 Les gnolls sont des humanoïdes canins féroces à la fourrure tachetée et aux yeux brillants de malice. Ils portent des trophées sanglants arrachés à leurs victimes et poussent des cris perçants en chargeant au combat. Leur société brutale est gouvernée par la loi du plus fort.

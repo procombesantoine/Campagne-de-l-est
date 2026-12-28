@@ -1,6 +1,6 @@
 # Zombies
 
-![Illustration d'un zombie](/static/img/zombie.jpg)
+![Illustration d'un zombie](../public/images/zombie.jpg)
 *Un zombie en décomposition avançant inexorablement. (Source : Pixabay)*
 
 Les zombies sont des cadavres animés par une énergie nécromantique infâme. Leurs corps pourrissants sont couverts de plaies béantes et ils émettent une puanteur insoutenable. Ils avancent inexorablement vers toute chair vivante, poussés par une faim surnaturelle.

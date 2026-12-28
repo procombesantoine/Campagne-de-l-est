@@ -1,6 +1,6 @@
 # Soldat Dwendalien
 
-![Illustration d'un soldat Dwendalien](/static/img/soldat-dwendalien.jpg)
+![Illustration d'un soldat Dwendalien](../public/images/soldat-dwendalien.jpg)
 *Un fier soldat de l'Empire Dwendalien en armure. (Source : Pixabay)*
 
 Les soldats Dwendaliens sont les forces armées disciplinées de l'Empire. Ils portent des uniformes distinctifs aux couleurs de leurs régiments et sont équipés d'armes et d'armures de qualité. On les reconnaît à leur maintien fier et à leur détermination inébranlable.

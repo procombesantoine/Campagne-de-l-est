@@ -1,6 +1,6 @@
 # Nuée de serpents
 
-![Illustration d'une nuée de serpents](/static/img/nuee-de-serpents.jpg)
+![Illustration d'une nuée de serpents](../public/images/nuee-de-serpents.jpg)
 *Un essaim grouillant de serpents venimeux. (Source : Pixabay)*
 
 Les nuées de serpents sont des essaims grouillants composés de centaines de serpents venimeux. Elles rampent et ondulent comme une masse unique, envahissant tout sur leur passage. Leurs corps entremêlés forment des motifs hypnotiques qui fascinent autant qu'ils terrifient.
