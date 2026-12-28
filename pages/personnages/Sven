@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../../css/style.css">
+  <title>Sven - Wiki de la Campagne de l'Est</title>
+</head>
+<body>
+  <header>
+    <h1>Wiki de la Campagne de l'Est</h1>
+    <nav>
+      <ul>
+        <li><a href="../../index.html">Accueil</a></li>
+        <li><a href="../monstres/index.html">Monstres</a></li>
+        <li><a href="index.html">Personnages</a></li>
+        <li><a href="../lieux/index.html">Lieux</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+  <main>
+    <article>
+      <h2>Sven</h2>
+      
+      <figure>
+        <img src="../../img/sven.jpg" alt="Portrait de Sven">
+        <figcaption>Sven, Paladin Humain</figcaption>
+      </figure>
+      
+      <section>
+        <h3>Caractéristiques</h3>
+        <ul>
+          <li>Nom : Sven</li>
+          <li>Joueur : Elliot</li>
+          <li>Race : Humain</li>
+          <li>Sexe : Masculin</li>  
+          <li>Âge : 26 ans</li>
+          <li>Taille : 1m90</li>
+          <li>Poids : 95 lb (43 kg)</li>  
+          <li>Yeux : Bleus</li>
+          <li>Cheveux : Chauve</li>
+          <li>Peau : Légèrement bronzée</li>
+          <li>Classe : Paladin</li>
+          <li>Niveau : 6</li>  
+          <li>Serment : Rédemption</li>
+          <li>Background : Acolyte</li>
+          <li>Divinité : Sehanine</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Statistiques</h3>
+        <ul>  
+          <li>Force (STR) : 16</li>
+          <li>Dextérité (DEX) : 7</li>
+          <li>Constitution (CON) : 15</li>    
+          <li>Intelligence (INT) : 9</li>
+          <li>Sagesse (WIS) : 15</li>
+          <li>Charisme (CHA) : 14</li>
+          <li>Classe d'Armure (AC) : 16</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
