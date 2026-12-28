@@ -1,6 +1,6 @@
 # Araignée géante
 
-![Illustration d'une araignée géante](/img/araignee-geante.jpg)
+![Illustration d'une araignée géante](/static/img/araignee-geante.jpg)
 *Une araignée géante menaçante aux multiples yeux brillants. (Source : Wikimedia Commons)*
 
 Les araignées géantes sont d'énormes arachnides poilus aux pattes épineuses et aux mandibules cliquetantes. Leurs huit yeux noirs et brillants reflètent la lueur de la lune, et leurs toiles gigantesques peuvent piéger même les plus grandes proies.  

@@ -1,6 +1,6 @@
 # Redcap
 
-![Illustration d'un redcap](/img/redcap.jpg)
+![Illustration d'un redcap](/static/img/redcap.jpg)
 *Un redcap agressif coiffé de son chapeau caractéristique. (Source : Pixabay)*
 
 Les redcaps sont des fées maléfiques reconnaissables à leur bonnet rouge vif. Selon la légende, ils trempent leurs bonnets dans le sang de leurs victimes pour leur donner cette couleur distinctive. Ces créatures vicieuses et sournoises adorent tendre des embuscades aux voyageurs.
